@@ -1,0 +1,28 @@
+body{
+    /*no body eu controlo a pagina toda*/
+    font-family: Arial, Helvetica, sans-serif; /*fonte da pagina toda*/
+    background-color: rgb(223, 146, 206); /*cor do fundo da pagina*/
+    color: black; /*cor da fonte*/
+}
+header{
+    background-color: rgb(207, 56, 182);
+    color: #fff;
+    padding: 50px;
+}
+main{
+    background-color: #fff;
+    padding: 50px;
+}
+footer{
+    background-color: rgb(207, 56, 182);
+    color: #fff;
+    height: 100px; /*altura*/
+    padding: 50px;
+    
+}
+a{
+    color: #fff;
+    padding: 5px; /*espacos entre as margens*/
+}
+
+    
